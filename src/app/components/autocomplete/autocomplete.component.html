@@ -1,0 +1,12 @@
+<div class="autocomplete-wrapper">
+  <input type="text" [placeholder]="placeholder" [(ngModel)]="model" (input)="onInputChange(model)" (focus)="showSuggestions = true" (blur)="onBlur()" />
+  @if(showSuggestions && filtered.length > 0) {
+    <ul class="autocomplete-list">
+      @for(opt of filtered; track opt) {
+        <li (mousedown)="onSelect(opt)">
+          {{ opt.name }}
+        </li>
+      }
+    </ul>
+  }
+</div>

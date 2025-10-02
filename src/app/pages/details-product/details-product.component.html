@@ -1,0 +1,24 @@
+<section class="info-products">
+    <div class="line1">
+        <div class="line">
+            <a routerLink="/home">
+                <fa-icon [icon]="faHouse"></fa-icon>
+            </a>
+            <a routerLink="/home">Inicio</a>
+        </div>
+    </div>
+    <div class="details">.
+        <div class="details-products">
+            <img [src]=" product.currentImage" alt="" (mouseenter)="onHover()" (mouseleave)="onLeave()" style="width: 400px; height: 600px;">
+            <div class="description">                
+                <h2>{{product.name}}</h2>
+                
+                <p>Q. {{product.price | price }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="recomendations">
+        <h1>Te recomendamos</h1>
+        <app-carrusel (loadingFinished)="onLoaderCarousselFinished()"></app-carrusel>
+    </div>
+</section>

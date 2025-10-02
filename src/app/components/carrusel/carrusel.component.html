@@ -1,0 +1,32 @@
+<div class="pasteles_menu1">
+  <h1>Panadería</h1>
+</div>
+<div class="carousel-container" #carouselContainer>
+  <div class="carousel">
+    @for (item of bakery; track item) {
+      <div class="product">
+        <fa-icon [icon]="item.favorite ? faHeartSolid : faHeartRegular" [ngClass]="{ 'favorite': item.favorite }"
+          (click)="toggleFavorite(item); $event.stopPropagation()" class="heart"></fa-icon>
+        <img [src]="item.image" alt="Panadería img.">
+        <p>{{item.name}}</p>
+      </div>
+    }
+  </div>
+</div>
+
+
+<div class="pasteles_menu1">
+  <h1>Pastelería</h1>
+</div>
+<div class="carousel-container" #carouselContainer1>
+  <div class="carousel">
+    @for (item of pastry; track item) {
+      <div class="product">
+        <fa-icon [icon]="item.favorite ? faHeartSolid : faHeartRegular" [ngClass]="{ 'favorite': item.favorite }"
+          (click)="toggleFavorite(item); $event.stopPropagation()" class="heart"></fa-icon>
+        <img [src]="item.image" alt="Pastelería img.">
+        <p>{{item.name}}</p>
+      </div>
+    }
+  </div>
+</div>

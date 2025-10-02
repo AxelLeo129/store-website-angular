@@ -1,0 +1,7 @@
+<app-loader [isLoading]="bannerLoading && carousselLoading"></app-loader>
+<app-banner [key]="'home'" (loadingFinished)="onLoaderBannerFinished()"></app-banner>
+<div class="Bienvenido">
+    <h1>¡Hola! Bienvenido</h1>
+</div>
+<app-carrusel (loadingFinished)="onLoaderCarousselFinished()"></app-carrusel>
+<app-background/>

@@ -1,0 +1,81 @@
+/* Sección Aviso de Privacidad */
+.politica-privacidad {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.politica-privacidad h1 {
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    color: #000;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+}
+
+.politica-privacidad h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 30px;
+}
+
+.politica-privacidad p {
+    line-height: 2;
+    font-size: 18px;
+    font-weight: 200;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.politica-privacidad ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.politica-privacidad ul li {
+    font-size: 18px;
+    font-weight: 200;
+    color: #000;
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .politica-privacidad {
+        padding: 40px 15px;
+    }
+
+    .politica-privacidad h1 {
+        font-size: 32px;
+    }
+
+    .politica-privacidad h2 {
+        font-size: 22px;
+    }
+
+    .politica-privacidad p, .politica-privacidad ul li {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .politica-privacidad {
+        padding: 30px 10px;
+    }
+
+    .politica-privacidad h1 {
+        font-size: 28px;
+    }
+
+    .politica-privacidad h2 {
+        font-size: 20px;
+    }
+
+    .politica-privacidad p, .politica-privacidad ul li {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}

@@ -1,0 +1,12 @@
+<app-loader [isLoading]="loading"></app-loader>
+<section class="categorias">
+    <div class="contenedor">
+        <h1>Nuestras Categorías</h1>
+        <div class="grid-categorias">
+            @for(catalog of catalogs; track catalog) {<a (click)="goToProducts(catalog.filter, catalog.name)" class="categoria">
+                <img [src]="catalog.image" [alt]="catalog.name" [style.width]="catalog.width ? catalog.width : null">
+                <h2>{{catalog.name}}</h2>
+            </a>}
+        </div>
+    </div>
+</section>

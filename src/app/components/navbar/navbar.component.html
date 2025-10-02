@@ -1,0 +1,28 @@
+<header [ngStyle]="isSearchOpen ? { 'height': '120px' } : { 'height': '160px' }">
+    <div class="header">
+        <div class="logo">
+            <a routerLink="/home">
+                <img src="assets/logos/logo.png" alt="Panadely" class="logo">
+            </a>
+        </div>
+
+        <nav class="menu-container" #menuRef [class.open]="isOpen">
+            <ul class="items">
+                <li (click)="closeSidenav()"><a routerLink="/us">Nosotros</a></li>
+                <li (click)="closeSidenav()"><a routerLink="/catalog">Catálogo</a></li>
+                <li (click)="closeSidenav()"><a routerLink="/stores">Pastelerías</a></li>
+                <li (click)="closeSidenav()"><a routerLink="/jobs">Empleos</a></li>
+                <li (click)="closeSidenav()" id="search-option">
+                    <fa-icon [icon]="faSearch" (click)="toggleSearch()" style="cursor: pointer;"></fa-icon>
+                </li>
+            </ul>
+        </nav>
+        <fa-icon class="close-icon" *ngIf="isOpen" (click)="openSidenav()" [icon]="faArrowRight"></fa-icon>
+        <fa-icon class="menu-icon" *ngIf="!isOpen" (click)="openSidenav()" [icon]="faBars"></fa-icon>
+
+    </div>
+    <div class="search-container" [ngClass]="{ 'collapsed': !isSearchOpen }">
+        <input type="text" placeholder="Buscar producto..." [(ngModel)]="searchTerm" (input)="filterProducts()" />
+        @if(searchTerm.length > 0) { <button class="clear-button" (click)="clearSearch()" >Borrar</button> }
+    </div>
+</header>

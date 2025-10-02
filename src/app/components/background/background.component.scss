@@ -1,0 +1,19 @@
+.imagen_fondo2 {
+    background-image: url(/assets/backgrounds/una.webp);
+}
+
+.imagen_fondo1 {
+    background-image: url(/assets/backgrounds/dos.png); 
+}
+
+.imagen_fondo1, .imagen_fondo2 {
+    height: 15em;
+    width: 100%;
+    display: block;
+}
+
+@media (max-width:768px){
+    .imagen_fondo1, .imagen_fondo2{
+        height: 8rem;
+    }
+}

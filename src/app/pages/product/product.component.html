@@ -1,0 +1,17 @@
+<app-loader [isLoading]="loading"></app-loader>
+<section class="productos">
+    @if(products.length > 0) {
+        <div class="contenedor">
+            <h1>{{title}}</h1>
+            <div class="grid-productos">
+                @for(product of products; track product){<a class="producto" (click)="goToDetails(product.id)">
+                    <img [src]="product.currentImage || 'assets/images/breat.jpg'" (mouseenter)="onHover($index)" (mouseleave)="onLeave($index)" alt="Producto 1">
+                    <h2>{{product.name}}</h2>
+                </a>}
+            </div>
+        </div>
+    }    
+    @else {
+        <app-error-404 />
+    }   
+</section>

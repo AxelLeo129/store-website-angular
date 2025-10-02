@@ -1,0 +1,247 @@
+/* Aplicar fuentes según los requerimientos */
+
+
+
+h1, h2, h3 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    color: #000;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+p {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 200;
+    color: #000;
+}
+
+.icon{
+    width: 23px;
+}
+/* Sección "¿Quiénes somos?" */
+.nosotros {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nosotros h1 {
+    font-size: 50px;
+    width: 40%;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    gap: 20px;
+}
+
+/* Estilos para la parte de misión y visión */
+.mision-vision {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.mision-vision .imagen img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.imagen img:hover{
+    transform: scale(1.1);
+    transition: transform 0.5s ease-in-out;
+}
+
+.mision-vision .texto {
+    width: 50%;
+}
+
+/* Sección de Valores */
+.valores {
+    text-align: center;
+    padding: 0px 8em;
+    background: white;
+}
+
+.valores h2{
+    font-size: 35px;
+}
+
+.grid-valores {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.filosofia-panadely{
+    text-align: center;
+    padding-bottom: 10px;
+}
+.valor {
+    background: #fff;
+    padding: 20px;
+    width: 20%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+}
+
+.valor:hover {
+    transform: scale(1.05);
+}
+
+/* Íconos sobre los valores */
+.valor i {
+    font-size: 30px;
+    color: #672575;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Sección de Historia */
+.historia {
+    text-align: center;
+    padding: 20px;
+    max-width: 60%;
+    margin: auto;
+}
+
+.historia p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+.historia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.historia h2{
+    font-size: 35px;
+    
+}
+.imagen-destacada {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.imagen-destacada img {
+    display: block;
+    max-width: 100%;
+    margin: auto;
+}
+
+.images{
+    padding: 0px 10em 20px 15em;
+}
+
+.imagen-destacada img:hover{
+    transform: scale(1.1);
+    transition: transform 0.5s ease-in-out;
+}
+
+
+/* ------------------- RESPONSIVE DESIGN ------------------- */
+@media screen and (max-width: 1024px) {
+    .nosotros {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px;
+    }
+
+    .nosotros h1 {
+        width: 100%;
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .info-container {
+        width: 100%;
+    }
+
+    .mision-vision {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mision-vision .texto {
+        width: 100%;
+    }
+
+    .valor {
+        width: 50%;
+    }
+    .historia-grid{
+        grid-template-columns: 1fr;
+    }
+    
+    
+}
+
+@media screen and (max-width: 768px) {
+
+    .valores{
+        padding: 0 4rem;
+    }
+    .nosotros {
+        padding: 20px;
+    }
+
+    .nosotros h1 {
+        font-size: 30px;
+    }
+
+    .valores h2, h2, .historia h2{
+        font-size: 20px;
+    }
+
+    .grid-valores {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .valor {
+        width: 100%;
+    }
+    .images{
+        padding: 0px;
+    }
+    .imagen-destacada{
+        margin: 0;
+        align-content: center;
+        flex-direction: column;
+    }
+    .imagen-destacada img{
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nosotros h1 {
+        font-size: 24px;
+    }
+    .historia p {
+        font-size: 16px;
+    }
+    .hisotira h2{
+        text-align: center;
+        color: #d40c0c;
+    }
+}

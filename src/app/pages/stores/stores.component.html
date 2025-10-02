@@ -1,0 +1,42 @@
+<app-loader [isLoading]="loading"></app-loader>
+<section class="mapa">
+	<div class="contenedor">
+		<h1>Ubicaciones de nuestras pastelerías</h1>
+		<p>Encuentra la tienda más cercana y disfruta de nuestros deliciosos productos.</p>
+
+		<div class="max-container">
+			<div class="search-container">
+				<app-autocomplete style="width: 100%; padding: 10px;" [(model)]="searchTerm" [options]="departments"
+					[placeholder]="'Elige un departamento'" (selectOption)="onDepartmentSelected($event)">
+				</app-autocomplete>
+				@if(searchTerm.length > 0) { <button class="clear-button" (click)="clearSearch()">Borrar</button> }
+			</div>
+		</div>
+
+		<div class="mapa-contenedor">
+			<google-map width="100%" height="400px" [center]="center" [zoom]="zoom">
+				<map-marker *ngFor="let marker of markers" [position]="marker.position" [title]="marker.title"
+					[options]="{ icon: marker.icon }" (mapClick)="setCurrentStore(marker)"></map-marker>
+			</google-map>
+		</div>
+
+
+		@if(currentStore) {<div class="info-pasteleria">
+			<h2>Pastelería</h2>
+			<p>{{currentStore.Store}}</p>
+			<div class="locations">
+				<a [href]="getWazeLink(currentStore)" target="_blank" rel="noopener noreferrer">
+					<img src="assets/icons/waze.svg" alt="Ir con Waze" />
+				</a>
+				<a [href]="getGoogleMapsLink(currentStore)" target="_blank" rel="noopener noreferrer">
+					<img src="assets/icons/googlemaps.svg" alt="Ir con Google Maps" />
+				</a>
+			</div>
+			<h2>Dirección</h2>
+			<p>{{currentStore.Address}}</p>
+
+			<h2>Horario</h2>
+			<p>{{currentStore.Schedule}}</p>
+		</div>}
+	</div>
+</section>

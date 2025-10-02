@@ -1,0 +1,74 @@
+/* Sección Términos y Condiciones */
+.terminos-condiciones {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+    font-family: 'Raleway', sans-serif;
+}
+
+/* Título principal */
+.terminos-condiciones h1 {
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    color: #000;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+}
+
+/* Subtítulos */
+.terminos-condiciones h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 30px;
+}
+
+/* Párrafos */
+.terminos-condiciones p {
+    font-size: 18px;
+    font-weight: 200;
+    color: #000;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+/* 🔹 Ajustes para tablets */
+@media (max-width: 768px) {
+    .terminos-condiciones {
+        padding: 40px 15px; /* Reduce el padding */
+    }
+
+    .terminos-condiciones h1 {
+        font-size: 32px; /* Reduce el tamaño del título */
+    }
+
+    .terminos-condiciones h2 {
+        font-size: 22px; /* Reduce el tamaño del subtítulo */
+    }
+
+    .terminos-condiciones p {
+        font-size: 16px; /* Reduce el tamaño del texto */
+        line-height: 1.5;
+    }
+}
+
+/* 🔹 Ajustes para móviles */
+@media (max-width: 480px) {
+    .terminos-condiciones {
+        padding: 30px 10px; /* Reduce aún más el padding */
+    }
+
+    .terminos-condiciones h1 {
+        font-size: 28px; /* Ajuste más pequeño para pantallas pequeñas */
+    }
+
+    .terminos-condiciones h2 {
+        font-size: 20px;
+    }
+
+    .terminos-condiciones p {
+        font-size: 15px; /* Tamaño más pequeño para mayor legibilidad */
+        line-height: 1.4;
+    }
+}

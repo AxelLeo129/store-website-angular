@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 120px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000; // para que quede sobre otros elementos
+    background-color: white; // importante si el contenido de atrás se mueve
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); // opcional para darle efecto de elevación
+}
+
+.header {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/** Logo dentro del header */
+.logo {
+    width: 350px;
+    height: auto;
+}
+
+
+.menu-icon {
+    padding-right: 2%;
+}
+
+/* 🔹 Menú lateral */
+.menu-container {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    /* Oculto al inicio */
+    width: 250px;
+    height: 100%;
+    background: #fab600;
+    /* Fondo amarillo */
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+    transition: right 0.3s ease-in-out;
+    text-align: center;
+    &.Open{
+        right: 0;
+    }
+}
+
+/* 🔹 Mostrar el menú cuando se active */
+.menu-container.open {
+    right: 0;
+}
+
+/* 🔹 Estilos de los elementos del menú */
+.items {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    list-style: none;
+    padding: 10px;
+}
+
+
+
+/* Estilos del menú */
+.items li {
+    list-style: none;
+    margin: 0 15px;
+}
+
+.items a {
+    position: relative;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 200;
+    /* Mantiene el peso ligero */
+    font-family: 'Raleway', sans-serif;
+    /* Aplica la fuente */
+    padding: 5px 10px;
+    transition: color 0.3s ease;
+}
+
+/* Efecto de iluminación al pasar el cursor */
+.items a::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 100%;
+    height: 8px;
+    background: rgba(128, 0, 128, 0.3);
+    /* Color de iluminación */
+    border-radius: 10px;
+    transform: translateX(-50%) scaleX(0);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+}
+
+.items a:hover {
+    color: #672575;
+    /* Cambia el color del texto */
+}
+
+.items a:hover::before {
+    transform: translateX(-50%) scaleX(1);
+    opacity: 1;
+}
+
+
+
+.search_icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+/* Botón de búsqueda */
+.search-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+/* Contenedor del input con collapse */
+.search-container {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Clase activa cuando el buscador está abierto */
+.search-container.collapsed {
+    max-height: 50px; /* Se ajusta al tamaño del input */
+    padding: 5px;
+}
+
+/* Estilos del input */
+.search-container input {
+    width: 100%;
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    flex: 1;
+}
+
+/* Botón de borrar (Ahora está fuera del collapse y siempre visible) */
+.clear-button {
+    background-color: #e74c3c; /* Rojo */
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.close-icon {
+    top: 20px;
+    z-index: 1002;
+    font-size: 120%;
+    cursor: pointer;
+}
+  
+/* Hover del botón */
+.clear-button:hover {
+    background-color: #c0392b; /* Rojo más oscuro */
+    transform: scale(1.1);
+}
+
+@media (max-width: 1024px) {
+    .logo{
+        width: 50%;
+    }
+    .menu-icon {
+        padding-right: 20px;
+    }
+    .close-icon{
+        padding-right: 12%;
+    }
+    .items li {
+        padding: 10px;
+    }
+    .menu-container{
+        padding-top: 10%;
+    }
+    #serch-option{
+        padding-left: 10px;
+    }
+
+    .items {
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* Centra verticalmente */
+        height: 50%; /* Ocupa toda la altura del contenedor */
+        gap: 15px;
+    }
+    
+    .items li {
+        padding: 0;
+    }
+}
+@media (max-width: 540px){
+    .logo{
+        width: 70%;
+    }
+    .close-icon{
+        padding-right: 20%;
+    }
+    
+}
+
+@media (max-width: 414px){
+    .logo{
+        width: 80%;
+    }
+    .close-icon{
+        padding-right: 25%;
+    }
+}
+@media (max-width: 430px){
+
+    .close-icon{
+        padding-right: 25%;
+    }
+}
+
+
+
+/* 🔹 Responsividad - Pantallas grandes */
+@media (min-width: 1025px) {
+
+
+    .menu-container {
+        position: static;
+        right: 0;
+        width: auto;
+        height: auto;
+        background: none;
+        box-shadow: none;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+    .close-icon{
+        display: none;
+    }
+
+    .items {
+        display: flex;
+        gap: 20px;
+        align-content: center;
+        align-items: center;
+    }
+    .items li {
+        border-bottom: none;
+    }
+    #search-option {
+        order: 6;
+        /* Mueve la lupa al final del menú */
+    }
+}

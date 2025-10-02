@@ -1,0 +1,35 @@
+.iconos-entre{
+    text-align: center;
+}
+.iconos-entre1 img{
+    width: 120px;
+}
+
+@media (max-width: 990px) {
+    .iconos-entre{
+        text-align: center;
+    }
+    .iconos-entre1 img{
+        width: 100px;
+    }
+}
+
+@media (max-width: 768px) {
+    .iconos-entre{
+        padding: 0.5rem 0;
+        text-align: center;
+    }
+    .iconos-entre1 img{
+        width: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .iconos-entre{
+        text-align: center;
+    }
+    .iconos-entre1 img{
+        width: 50px;
+    }
+}
+

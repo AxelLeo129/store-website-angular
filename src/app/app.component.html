@@ -1,0 +1,20 @@
+<app-navbar (searchEmit)="getProducts($event)" />
+<div [class.hidden]="products.length > 0">
+    <router-outlet></router-outlet>
+</div>
+@if(products.length > 0) { 
+    <section class="productos">
+        <div class="contenedor">
+            <h1>Productos encontrados</h1>
+            <div class="grid-productos">
+                @for(product of products; track product){
+                    <a class="producto" (click)="goToDetails(product.id)">
+                        <img [src]="product.img || 'assets/images/breat.jpg'" alt="Producto 1">
+                        <h2>{{product.name}}</h2>
+                    </a>
+                }
+            </div>
+        </div>
+    </section>
+}
+<app-footer/>

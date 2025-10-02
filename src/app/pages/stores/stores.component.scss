@@ -1,0 +1,142 @@
+/* Sección del mapa */
+.mapa {
+	text-align: center;
+	padding: 50px 20px;
+	background-color: #f8f8f8;
+}
+
+h1 {
+	font-family: 'Raleway', sans-serif;
+	font-weight: 800;
+	font-size: 30px;
+	color: #672575;
+}
+
+h2 {
+	font-family: 'Raleway', sans-serif;
+	font-weight: 600;
+	color: #672575;
+}
+
+.mapa p {
+	font-family: 'Raleway', sans-serif;
+	font-weight: 400;
+	font-size: 18px;
+	color: #333;
+	margin-bottom: 20px;
+}
+
+.mapa-contenedor {
+	width: 100%;
+	max-width: 800px;
+	height: 400px;
+	background-color: #e0e0e0;
+	border: 3px solid #fab600;
+	border-radius: 10px;
+	margin: 0 auto;
+	color: #672575;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.max-container {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	/* soporte móvil */
+	gap: 10px;
+	position: relative;
+	/* importante para ng-select dropdown */
+}
+
+/* Contenedor del input */
+.search-container {
+	width: 50%;
+	padding: 5px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	overflow: visible;
+	/* permite dropdowns */
+}
+
+/* Estilos del input */
+.search-container input {
+	width: 100%;
+	padding: 8px;
+	font-size: 1rem;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	display: block;
+	flex: 1;
+}
+
+/* Botón de borrar */
+.clear-button {
+	background-color: #e74c3c;
+	/* Rojo */
+	color: white;
+	border: none;
+	padding: 6px 10px;
+	border-radius: 5px;
+	font-size: 14px;
+	cursor: pointer;
+	transition: background-color 0.3s, transform 0.2s;
+	display: inline-block;
+	margin-left: 10px;
+}
+
+.clear-button:hover {
+	background-color: #c0392b;
+	/* Rojo más oscuro */
+	transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.mapa h2 {
+		font-size: 28px;
+	}
+
+	.mapa p {
+		font-size: 16px;
+	}
+
+	.mapa-contenedor {
+		height: 300px;
+	}
+
+	.search-container {
+		width: 90%;
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.clear-button {
+		width: 100%;
+		margin: 0;
+	}
+}
+
+.locations {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	gap: 32px;
+}
+
+.locations a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	cursor: pointer;
+}
+
+.locations a img,
+.locations a img {
+	width: auto;
+	height: 100%;
+}

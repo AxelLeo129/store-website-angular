@@ -1,0 +1,81 @@
+<app-loader [isLoading]="loading && bannerLoading"></app-loader>
+<app-banner [key]="'us'" (loadingFinished)="onLoaderBannerFinished()"></app-banner>
+<section class="nosotros">
+    <h1>¿Quiénes somos?</h1>
+    <div class="info-container">
+        <div class="filosofia-panadely">
+            <h2>Filosofía Panadely</h2>
+            <p>Promover momentos felices para compartir con familia y amigos.</p>
+        </div>
+        <div class="mision-vision">
+            <div class="imagen">
+                <img src="assets/images/DSC_6780.png" alt="Imagen de la empresa">
+            </div>
+            <div class="texto">
+                <h2>Misión</h2>
+                <p>Ofrecer a las familias guatemaltecas momentos felices a través de nuestros productos y servicios.</p>
+            </div>
+        </div>
+        
+        <div class="mision-vision">
+            <div class="texto">
+                <h2>Visión</h2>
+                <p>Ser una empresa reconocida por los guatemaltecos, por nuestros productos de calidad y servicio de excelencia.</p>
+            </div>
+            <div class="imagen">
+                <img src="assets/backgrounds/us.jpg" alt="Visión de la empresa">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Sección de Valores -->
+<section class="valores">
+    <h2>Nuestros valores</h2>
+    <div class="grid-valores">
+        <div class="valor">
+            <fa-icon [icon]="faHandshake" size="2x" style="color:#672575;" ></fa-icon>
+            <h3 class="sub">Compromiso</h3>
+            <p>Asumimos con responsabilidad cada desafío, garantizando un servicio confiable y orientado a las necesidades de nuestros clientes.</p>
+        </div>
+
+        <div class="valor">
+            <fa-icon [icon]="faBalanceScale" size="2x" style="color:#672575;"></fa-icon>
+            <h3 class="sub">Honestidad</h3>
+            <p>Actuamos con transparencia, ética e integridad, construyendo relaciones de confianza basadas en el respeto y la verdad.</p>
+        </div>
+
+        <div class="valor">
+            <fa-icon [icon]="faStar" size="2x" style="color:#672575"></fa-icon>
+            <h3 class="sub">Excelencia</h3>
+            <p>Buscamos superar expectativas a través de la mejora continua, la innovación y la entrega de productos de alta calidad.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Sección Historia -->
+<section class="historia">
+    <h2>Historia de Panadely</h2>
+    <div class="historia-grid">
+        <p>
+            Nuestra historia comienza a finales del año 2003 en Ciudad Vieja Sacatepéquez.
+            Con una trayectoria familiar de panificadores y gran entusiasmo, inauguramos nuestro primer punto de venta ofreciendo variedad de pan tradicional guatemalteco. <br>
+            <br>La aceptación de nuestros clientes nos motivó a expandirnos a los departamentos de Escuintla, Chimaltenango, Suchitepéquez, Santa Rosa, El Progreso, Zacapa, Chiquimula y recientemente a Guatemala. <br>
+            <br>Con espíritu innovador en poco tiempo incorporamos a nuestro catálogo de productos una variedad y deliciosa línea de pasteles fríos, que hoy día es nuestra especialidad.
+        </p>
+        <p>
+            Hoy en día, son 50 pastelerías y panaderías distribuidas en estas regiones, y queremos seguir llevando nuestro sabor y calidad a más departamentos del país. <br> 
+            <br>Nos apasiona lo que hacemos, ya que llevamos dulzura y felicidad a los hogares guatemaltecos y de esta manera contribuimos a engrandecer nuestro país Guatemala por medio de la generación de empleo digno.
+        </p>
+        
+    </div>
+</section>
+
+<section class="images">
+    <div class="imagen-destacada">
+        <img src="assets/logos/logo1.jpg" alt="Historia de la empresa" width="15%">
+        <img src="assets/logos/logo2.jpg" alt="Historia de la empresa" width="15%">
+        <img src="assets/logos/logo.png" alt="Historia del la empresa" width="20%">
+    </div>
+</section>
